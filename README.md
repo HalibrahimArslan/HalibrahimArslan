@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-0f1530?style=for-the-badge&logo=googlechrome&logoColor=ffd166" alt="Portfolyo"/></a>
-  <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-0f1530?style=for-the-badge&logo=gmail&logoColor=ff7a5c" alt="E-posta"/></a>
-  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-0f1530?style=for-the-badge&logo=openjdk&logoColor=8a6cff" alt="Senior Java pozisyonlarına açığım"/>
+  <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-070d1f?style=for-the-badge&logo=googlechrome&logoColor=00d4ff" alt="Portfolyo"/></a>
+  <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-070d1f?style=for-the-badge&logo=gmail&logoColor=1f6bff" alt="E-posta"/></a>
+  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-070d1f?style=for-the-badge&logo=openjdk&logoColor=00e5a0" alt="Senior Java pozisyonlarına açığım"/>
 </p>
 
 ```java
@@ -79,8 +79,8 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 ## 📊 GitHub'da
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true&bg_color=0f1530&title_color=ffd166&text_color=d7dbef&icon_color=8a6cff&ring_color=f2557f&border_radius=16&locale=tr" alt="GitHub istatistikleri"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true&bg_color=0f1530&title_color=ffd166&text_color=d7dbef&border_radius=16&locale=tr" alt="En çok kullandığım diller"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true&bg_color=070d1f&title_color=00d4ff&text_color=c8d4ee&icon_color=1f6bff&ring_color=00d4ff&border_radius=16&locale=tr" alt="GitHub istatistikleri"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true&bg_color=070d1f&title_color=00d4ff&text_color=c8d4ee&border_radius=16&locale=tr" alt="En çok kullandığım diller"/>
 </p>
 
 <p align="center">

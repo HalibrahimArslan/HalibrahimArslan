@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
 <defs>
   <linearGradient id="g" x1="0" x2="1">
-    <stop offset="0" stop-color="#ffd166"/><stop offset=".25" stop-color="#ff7a5c"/>
-    <stop offset=".5" stop-color="#f2557f"/><stop offset=".75" stop-color="#8a6cff"/>
-    <stop offset="1" stop-color="#4f8dff"/>
+    <stop offset="0" stop-color="#00d4ff"/><stop offset=".4" stop-color="#1f6bff"/>
+    <stop offset=".75" stop-color="#6a4dff"/><stop offset="1" stop-color="#b24bff"/>
   </linearGradient>
-  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#8a6cff" stop-opacity=".35"/><stop offset="1" stop-color="#8a6cff" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="#4f8dff" stop-opacity=".22"/><stop offset="1" stop-color="#4f8dff" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#2a3670" stroke-width=".6" opacity=".45"/></pattern>
+  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#1f6bff" stop-opacity=".45"/><stop offset="1" stop-color="#1f6bff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="#00d4ff" stop-opacity=".18"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22345e" stroke-width=".6" opacity=".45"/></pattern>
   <clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
 </defs>
 <style>
@@ -21,29 +20,29 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <g clip-path="url(#clip)">
-  <rect width="1200" height="340" fill="#0f1530"/>
+  <rect width="1200" height="340" fill="#070d1f"/>
   <rect width="1200" height="340" fill="url(#grid)"/>
   <rect width="1200" height="340" fill="url(#glow1)"/>
   <rect width="1200" height="340" fill="url(#glow2)"/>
-  <polygon class="f" style="animation-delay:-0s" points="987.0,50.2 1033.0,50.2 1056.0,90.0 1033.0,129.8 987.0,129.8 964.0,90.0" fill="none" stroke="#8a6cff" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-1.2s" points="1095.0,174.0 1125.0,174.0 1140.0,200.0 1125.0,226.0 1095.0,226.0 1080.0,200.0" fill="none" stroke="#4f8dff" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-2.1s" points="919.0,210.9 941.0,210.9 952.0,230.0 941.0,249.1 919.0,249.1 908.0,230.0" fill="none" stroke="#ff7a5c" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-0.6s" points="1052.0,286.1 1068.0,286.1 1076.0,300.0 1068.0,313.9 1052.0,313.9 1044.0,300.0" fill="none" stroke="#ffd166" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-1.7s" points="854.0,109.6 866.0,109.6 872.0,120.0 866.0,130.4 854.0,130.4 848.0,120.0" fill="none" stroke="#f2557f" stroke-width="2" opacity=".55"/>
+  <polygon class="f" style="animation-delay:-0s" points="987.0,50.2 1033.0,50.2 1056.0,90.0 1033.0,129.8 987.0,129.8 964.0,90.0" fill="none" stroke="#1f6bff" stroke-width="2" opacity=".7"/>
+<polygon class="f" style="animation-delay:-1.2s" points="1095.0,174.0 1125.0,174.0 1140.0,200.0 1125.0,226.0 1095.0,226.0 1080.0,200.0" fill="none" stroke="#00d4ff" stroke-width="2" opacity=".7"/>
+<polygon class="f" style="animation-delay:-2.1s" points="919.0,210.9 941.0,210.9 952.0,230.0 941.0,249.1 919.0,249.1 908.0,230.0" fill="none" stroke="#6a4dff" stroke-width="2" opacity=".7"/>
+<polygon class="f" style="animation-delay:-0.6s" points="1052.0,286.1 1068.0,286.1 1076.0,300.0 1068.0,313.9 1052.0,313.9 1044.0,300.0" fill="none" stroke="#00e5a0" stroke-width="2" opacity=".7"/>
+<polygon class="f" style="animation-delay:-1.7s" points="854.0,109.6 866.0,109.6 872.0,120.0 866.0,130.4 854.0,130.4 848.0,120.0" fill="none" stroke="#b24bff" stroke-width="2" opacity=".7"/>
   <g transform="translate(1010 90)">
-    <polygon points="-13.0,-22.5 13.0,-22.5 26.0,0.0 13.0,22.5 -13.0,22.5 -26.0,0.0" fill="#172048" stroke="#ffd166" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="-13.0,-22.5 13.0,-22.5 26.0,0.0 13.0,22.5 -13.0,22.5 -26.0,0.0" fill="#0e1834" stroke="#00d4ff" stroke-width="3" stroke-linejoin="round"/>
   </g>
   <rect y="334" width="1200" height="6" fill="url(#g)"/>
 </g>
-<rect x=".5" y=".5" width="1199" height="339" rx="22" fill="none" stroke="#2a3670"/>
+<rect x=".5" y=".5" width="1199" height="339" rx="22" fill="none" stroke="#22345e"/>
 
 <g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace" font-size="17" class="in">
-  <text x="64" y="84" fill="#a0a8d0"><tspan fill="#ffd166">~/</tspan>backend <tspan fill="#8a6cff">❯</tspan> whoami<tspan class="cur" fill="#ffd166"> ▍</tspan></text>
+  <text x="64" y="84" fill="#8796bd"><tspan fill="#00d4ff">~/</tspan>backend <tspan fill="#b24bff">❯</tspan> whoami<tspan class="cur" fill="#00d4ff"> ▍</tspan></text>
 </g>
-<text x="62" y="152" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#eef0fa" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
+<text x="62" y="152" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#f5f8ff" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
 <rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#g)"/>
 <text x="64" y="218" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="27" font-weight="600" fill="url(#g)" class="in d2">Senior Java Engineer</text>
-<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="18" fill="#d7dbef" class="in d3">
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="18" fill="#c8d4ee" class="in d3">
   <text x="64" y="260">Spring Boot ile backend sistemleri · DDD &amp; hexagonal mimari</text>
   <text x="64" y="288">RabbitMQ ile olay tabanlı entegrasyon · Testcontainers ile gerçek testler</text>
 </g>

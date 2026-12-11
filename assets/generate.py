@@ -2,7 +2,7 @@
 """Profil README'sindeki SVG görselleri üretir.
 
 Kullanım:  python3 assets/generate.py
-Renkler docs/style.css paletiyle aynıdır. Kart metnini değiştirmek için
+Renkler aşağıdaki palet sabitlerinden gelir. Kart metnini değiştirmek için
 CARDS listesini düzenleyip betiği yeniden çalıştır.
 """
 from pathlib import Path
@@ -10,9 +10,10 @@ from html import escape
 
 OUT = Path(__file__).parent
 
-INK, INK2, LINE = "#0f1530", "#172048", "#2a3670"
-TEXT, SOFT, MUTED = "#eef0fa", "#d7dbef", "#a0a8d0"
-C1, C2, C3, C4, C5 = "#ffd166", "#ff7a5c", "#f2557f", "#8a6cff", "#4f8dff"
+# Kurumsal ve canlı palet: derin lacivert zemin, elektrik mavisi ekseni
+INK, INK2, LINE = "#070d1f", "#0e1834", "#22345e"
+TEXT, SOFT, MUTED = "#f5f8ff", "#c8d4ee", "#8796bd"
+C1, C2, C3, C4, C5 = "#00d4ff", "#1f6bff", "#6a4dff", "#b24bff", "#00e5a0"
 SANS = "'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace"
 
@@ -26,21 +27,20 @@ def hexagon(cx, cy, r):
 # ---------------------------------------------------------------- header
 def header():
     W, H = 1200, 340
-    floats = [(1010, 90, 46, C4, 0), (1110, 200, 30, C5, 1.2), (930, 230, 22, C2, 2.1),
-              (1060, 300, 16, C1, .6), (860, 120, 12, C3, 1.7)]
+    floats = [(1010, 90, 46, C2, 0), (1110, 200, 30, C1, 1.2), (930, 230, 22, C3, 2.1),
+              (1060, 300, 16, C5, .6), (860, 120, 12, C4, 1.7)]
     hexes = "\n".join(
         f'<polygon class="f" style="animation-delay:-{d}s" points="{hexagon(x, y, r)}" '
-        f'fill="none" stroke="{c}" stroke-width="2" opacity=".55"/>'
+        f'fill="none" stroke="{c}" stroke-width="2" opacity=".7"/>'
         for x, y, r, c, d in floats)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
 <defs>
   <linearGradient id="g" x1="0" x2="1">
-    <stop offset="0" stop-color="{C1}"/><stop offset=".25" stop-color="{C2}"/>
-    <stop offset=".5" stop-color="{C3}"/><stop offset=".75" stop-color="{C4}"/>
-    <stop offset="1" stop-color="{C5}"/>
+    <stop offset="0" stop-color="{C1}"/><stop offset=".4" stop-color="{C2}"/>
+    <stop offset=".75" stop-color="{C3}"/><stop offset="1" stop-color="{C4}"/>
   </linearGradient>
-  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="{C4}" stop-opacity=".35"/><stop offset="1" stop-color="{C4}" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="{C5}" stop-opacity=".22"/><stop offset="1" stop-color="{C5}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="{C2}" stop-opacity=".45"/><stop offset="1" stop-color="{C2}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="{C1}" stop-opacity=".18"/><stop offset="1" stop-color="{C1}" stop-opacity="0"/></radialGradient>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="{LINE}" stroke-width=".6" opacity=".45"/></pattern>
   <clipPath id="clip"><rect width="{W}" height="{H}" rx="22"/></clipPath>
 </defs>
@@ -108,7 +108,7 @@ CARDS = [
          lines=["Birleşmiş MR/PR'lardan ekran görüntülü sürüm dokümanı;",
                 "web, sunum, Markdown ve PDF çıktısı."],
          stack=["NestJS", "Prisma", "React", "Playwright"]),
-    dict(slug="prisma-audit", name="prisma-audit", tag="OPEN SOURCE · NPM", color=C3,
+    dict(slug="prisma-audit", name="prisma-audit", tag="OPEN SOURCE · NPM", color=C1,
          lines=["Hibernate Envers yaklaşımını Prisma'ya taşır:",
                 "*Aud tabloları, Revision kaydı, AuditReader."],
          stack=["TypeScript", "Prisma", "Node.js CLI"]),
@@ -129,7 +129,7 @@ def card(c):
     name_size = 24 if len(c["name"]) < 18 else 21
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(c['name'])}">
 <defs>
-  <radialGradient id="r" cx="1" cy="0" r=".9"><stop offset="0" stop-color="{c['color']}" stop-opacity=".18"/><stop offset="1" stop-color="{c['color']}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="r" cx="1" cy="0" r=".9"><stop offset="0" stop-color="{c['color']}" stop-opacity=".26"/><stop offset="1" stop-color="{c['color']}" stop-opacity="0"/></radialGradient>
   <clipPath id="k"><rect width="{W}" height="{H}" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#k)">
@@ -152,9 +152,9 @@ def divider():
     W, H = 1200, 24
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs><linearGradient id="g" x1="0" x2="1">
-<stop offset="0" stop-color="{C1}" stop-opacity="0"/><stop offset=".2" stop-color="{C2}"/>
-<stop offset=".5" stop-color="{C3}"/><stop offset=".8" stop-color="{C4}"/>
-<stop offset="1" stop-color="{C5}" stop-opacity="0"/></linearGradient></defs>
+<stop offset="0" stop-color="{C1}" stop-opacity="0"/><stop offset=".25" stop-color="{C1}"/>
+<stop offset=".5" stop-color="{C2}"/><stop offset=".75" stop-color="{C3}"/>
+<stop offset="1" stop-color="{C4}" stop-opacity="0"/></linearGradient></defs>
 <rect y="11" width="{W}" height="2" fill="url(#g)"/>
 <polygon points="{hexagon(600, 12, 9)}" fill="{INK}" stroke="{C1}" stroke-width="2"/>
 </svg>'''
