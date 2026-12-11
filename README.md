@@ -1,78 +1,88 @@
-# Merhaba 👋 Ben Halil İbrahim Arslan
+<a href="https://halibrahimarslan.github.io/HalibrahimArslan/">
+  <img src="assets/header.svg" alt="Halil İbrahim Arslan · Senior Java Engineer" width="100%"/>
+</a>
 
-## Senior Java Engineer
+<p align="center">
+  <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-0f1530?style=for-the-badge&logo=googlechrome&logoColor=ffd166" alt="Portfolyo"/></a>
+  <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-0f1530?style=for-the-badge&logo=gmail&logoColor=ff7a5c" alt="E-posta"/></a>
+  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-0f1530?style=for-the-badge&logo=openjdk&logoColor=8a6cff" alt="Senior Java pozisyonlarına açığım"/>
+</p>
 
-> Java ve Spring Boot ile backend sistemleri tasarlıyor ve geliştiriyorum: DDD ve hexagonal mimari, RabbitMQ ile güvenilir olay tabanlı entegrasyon, gerçek veritabanı ve kuyruğa karşı koşan testler. Gerektiğinde Next.js ve React ile ön yüzü de üstleniyorum.
+```java
+public record Engineer(String name, String role, Set<String> focus) {}
 
-- 🌐 Portfolyo: **[halibrahimarslan.github.io/HalibrahimArslan](https://halibrahimarslan.github.io/HalibrahimArslan/)**
-- 🌍 Türkiye'de yaşıyorum
-- ✉️ Bana ulaşabilirsin: [arslan.halibrahim@gmail.com](mailto:arslan.halibrahim@gmail.com)
-- 💼 Senior Java pozisyonları için görüşmeye açığım
+var me = new Engineer(
+    "Halil İbrahim Arslan",
+    "Senior Java Engineer",
+    Set.of("Spring Boot", "DDD & Hexagonal", "Event-driven / RabbitMQ",
+           "Testcontainers ile gerçek testler", "Next.js & React (gerektiğinde)")
+);
+```
 
-### ⭐ [Open WMS](https://github.com/HalibrahimArslan/open-wms): uçtan uca depo yönetim sistemi
+Java ve Spring Boot ile backend sistemleri tasarlıyorum. Domain'i altyapıdan ayırmayı, entegrasyonu olaylarla güvenilir kılmayı ve testleri mock'a değil **gerçek veritabanı ve kuyruğa** karşı koşturmayı seviyorum. Gerektiğinde Next.js ve React ile ön yüzü de üstleniyorum.
 
-Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlarını yöneten, ERP'den bağımsız bir depo yönetim sistemi. Spring Boot backend ve React arayüzü ayrı depolarda ([backend](https://github.com/HalibrahimArslan/open-wms) · [arayüz](https://github.com/HalibrahimArslan/open-wms-app)); Docker Compose ile tek komutta ayağa kalkıyor.
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-- **ERP'den bağımsız çekirdek:** Mikro ve Uyumsoft entegrasyonları tek bir `ErpOrderGateway` sözleşmesinin adaptörleri. Yeni bir ERP için bu arayüzü uygulayan bir servis yazmak yetiyor; ERP bağlı değilse sistem yerel veriyle çalışıyor.
-- **İş akışları:** Benzersiz barkodun yaşam döngüsü Spring Statemachine ile, toplama adresi seçimi Strategy deseniyle yönetiliyor.
-- **Altyapı:** Hibernate Envers ile denetim kaydı, Spring Security ve JWT ile yetkilendirme, JCache ile önbellek, Liquibase ile şema yönetimi.
-- **Test:** Testcontainers üzerinde PostgreSQL 18 ile entegrasyon testleri; API sözleşme testleri arayüzün kullandığı uçların yanıtlarını kayıtlı snapshot'larla karşılaştırıyor.
-- **Canlı ortam:** Actuator ve Prometheus metrikleri, Sentry, yapılandırılmış loglar, MinIO, WebSocket bildirimleri, gömülü Metabase raporları.
+## ⭐ Amiral gemisi
 
-`Java 25` `Spring Boot 4` `Spring Security` `Spring Data JPA` `Hibernate Envers` `Spring Statemachine` `Liquibase` `PostgreSQL` `MapStruct` `Testcontainers` `React` `MUI` `Docker`
+<a href="https://github.com/HalibrahimArslan/open-wms"><img src="assets/cards/open-wms.svg" alt="Open WMS" width="100%"/></a>
 
----
+Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlarını yöneten, ERP'den bağımsız bir depo yönetim sistemi. Spring Boot [backend](https://github.com/HalibrahimArslan/open-wms) ve React [arayüz](https://github.com/HalibrahimArslan/open-wms-app) ayrı depolarda; Docker Compose ile tek komutta ayağa kalkıyor.
 
-## Öne Çıkan Projeler
+| | |
+| :-- | :-- |
+| 🔌 **ERP'den bağımsız çekirdek** | Mikro ve Uyumsoft entegrasyonları tek bir `ErpOrderGateway` sözleşmesinin adaptörleri. Yeni ERP = bu arayüzü uygulayan bir servis; ERP yoksa sistem yerel veriyle çalışır. |
+| 🔁 **İş akışları** | Benzersiz barkodun yaşam döngüsü Spring Statemachine ile, toplama adresi seçimi Strategy deseniyle yönetilir. |
+| 🧱 **Altyapı** | Hibernate Envers ile denetim kaydı, Spring Security + JWT, JCache önbellek, Liquibase şema yönetimi. |
+| 🧪 **Test** | Testcontainers üzerinde PostgreSQL 18 ile entegrasyon testleri; API sözleşme testleri yanıtları kayıtlı snapshot'larla karşılaştırır. |
+| 📈 **Canlı ortam** | Actuator + Prometheus, Sentry, yapılandırılmış loglar, MinIO, WebSocket bildirimleri, gömülü Metabase raporları. |
 
-### Java
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-| Proje | Ne yapıyor | Stack |
-| --- | --- | --- |
-| [Open WMS](https://github.com/HalibrahimArslan/open-wms) | ERP'den bağımsız, uçtan uca depo yönetim sistemi ([arayüz](https://github.com/HalibrahimArslan/open-wms-app)) | Java 25, Spring Boot 4, Hibernate Envers, Spring Statemachine, Liquibase, PostgreSQL, React |
-| [rabbit-lab](https://github.com/HalibrahimArslan/queue-app) | Backoffice ile vitrin arasında ürün ve stok senkronizasyonu: transactional outbox (`FOR UPDATE SKIP LOCKED`), at-least-once teslim, idempotent tüketici, ArchUnit ile korunan hexagonal → onion geçişi | Java 21, Spring Boot 4.1, RabbitMQ, PostgreSQL, Flyway, Cucumber, Testcontainers |
-| [hexagonal-101](https://github.com/HalibrahimArslan/hexagonal-101) | Hexagonal mimariyle sipariş servisi: JPA'dan ayrı değişmez domain, Spring'siz application katmanı, katman başına testler (33 test) | Java 17, Spring Boot 4.1, Spring Data JPA, H2, JUnit 5 |
-| [spring-retry-recovery](https://github.com/HalibrahimArslan/spring-retry-recovery) | Spring Retry ile yeniden deneme, üstel backoff ve `@Recover` senaryoları | Java 21, Spring Boot, Spring Retry, Spring AOP |
-| [graphql-spring-boot](https://github.com/HalibrahimArslan/graphql-spring-boot) | Spring for GraphQL ile şema öncelikli API | Java 17, Spring Boot, Spring for GraphQL, Spring Data JPA |
+## 🧩 Öne çıkan projeler
 
-### Full-stack ve TypeScript
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/queue-app"><img src="assets/cards/rabbit-lab.svg" alt="rabbit-lab" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/hexagonal-101"><img src="assets/cards/hexagonal-101.svg" alt="hexagonal-101" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/spring-retry-recovery"><img src="assets/cards/spring-retry-recovery.svg" alt="spring-retry-recovery" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/graphql-spring-boot"><img src="assets/cards/graphql-spring-boot.svg" alt="graphql-spring-boot" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/Release-Manager"><img src="assets/cards/release-manager.svg" alt="Release-Manager" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/prisma-audit"><img src="assets/cards/prisma-audit.svg" alt="prisma-audit" width="100%"/></a></td>
+  </tr>
+</table>
 
-| Proje | Ne yapıyor | Stack |
-| --- | --- | --- |
-| [Release-Manager](https://github.com/HalibrahimArslan/Release-Manager) | Birleşmiş MR/PR'lardan ekran görüntülü sürüm dokümanı üretir; web, sunum, Markdown ve PDF çıktısı | NestJS, Prisma, PostgreSQL, React, MUI, Playwright |
-| [prisma-audit](https://github.com/HalibrahimArslan/prisma-audit) | Hibernate Envers yaklaşımını Prisma'ya taşıyan açık kaynak npm paketi: `*Aud` tabloları, `Revision` kaydı ve `AuditReader` | TypeScript, Prisma, Node.js CLI |
+<img src="assets/divider.svg" width="100%" alt=""/>
 
----
+## 🛠️ Araç kutusu
 
-## Yetenekler
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Java & backend</b><br/><br/><img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,rabbitmq,graphql&perline=3&theme=dark" alt="Java, Spring, Maven, Gradle, RabbitMQ, GraphQL"/></td>
+    <td align="center" width="33%"><b>Veri & altyapı</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,linux&perline=3&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Docker, Git, Linux"/></td>
+    <td align="center" width="33%"><b>Frontend & TypeScript</b><br/><br/><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,prisma,materialui&perline=3&theme=dark" alt="TypeScript, React, Next.js, NestJS, Prisma, MUI"/></td>
+  </tr>
+</table>
 
-**Java ve backend**
+| | |
+| :-- | :-- |
+| **Spring** | Spring Boot · Security · Data JPA · Hibernate · Envers · AMQP · Statemachine · Retry · for GraphQL |
+| **Test** | JUnit 5 · Testcontainers · Cucumber · ArchUnit · Playwright |
+| **Mimari** | DDD · Hexagonal · Onion · Olay tabanlı sistemler · Transactional outbox |
 
-[![Backend](https://skillicons.dev/icons?i=java,spring,maven,gradle,rabbitmq,graphql)](https://skillicons.dev)
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-**Veri ve altyapı**
+## 📊 GitHub'da
 
-[![Altyapı](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,linux)](https://skillicons.dev)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true&bg_color=0f1530&title_color=ffd166&text_color=d7dbef&icon_color=8a6cff&ring_color=f2557f&border_radius=16&locale=tr" alt="GitHub istatistikleri"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true&bg_color=0f1530&title_color=ffd166&text_color=d7dbef&border_radius=16&locale=tr" alt="En çok kullandığım diller"/>
+</p>
 
-**Frontend ve TypeScript**
-
-[![Frontend](https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,prisma,materialui)](https://skillicons.dev)
-
-- **Spring:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, Hibernate Envers, Spring AMQP, Spring Statemachine, Spring Retry, Spring for GraphQL
-- **Test:** JUnit 5, Testcontainers, Cucumber, ArchUnit, Playwright
-- **Mimari:** DDD, hexagonal, onion, olay tabanlı sistemler, transactional outbox
-
----
-
-## İletişim
-
-[![Portfolyo](https://img.shields.io/badge/Portfolyo-4F8DFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://halibrahimarslan.github.io/HalibrahimArslan/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HalibrahimArslan)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arslan.halibrahim@gmail.com)
-
----
-
-## İstatistikler
-
-![Stats](https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true)
-![En cok kullandigim diller](https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true)
+<p align="center">
+  <sub>📍 Türkiye · Senior Java rolleri için konuşmaya her zaman açığım — <a href="mailto:arslan.halibrahim@gmail.com">bir e-posta at</a>.</sub>
+</p>
