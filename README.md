@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-070d1f?style=for-the-badge&logo=googlechrome&logoColor=00d4ff" alt="Portfolyo"/></a>
-  <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-070d1f?style=for-the-badge&logo=gmail&logoColor=1f6bff" alt="E-posta"/></a>
-  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-070d1f?style=for-the-badge&logo=openjdk&logoColor=00e5a0" alt="Senior Java pozisyonlarına açığım"/>
+  <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-1f5fff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolyo"/></a>
+  <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-0891d1?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"/></a>
+  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-059669?style=for-the-badge&logo=openjdk&logoColor=white" alt="Senior Java pozisyonlarına açığım"/>
 </p>
 
 ```java
@@ -62,9 +62,9 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 
 <table>
   <tr>
-    <td align="center" width="33%"><b>Java & backend</b><br/><br/><img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,rabbitmq,graphql&perline=3&theme=dark" alt="Java, Spring, Maven, Gradle, RabbitMQ, GraphQL"/></td>
-    <td align="center" width="33%"><b>Veri & altyapı</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,linux&perline=3&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Docker, Git, Linux"/></td>
-    <td align="center" width="33%"><b>Frontend & TypeScript</b><br/><br/><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,prisma,materialui&perline=3&theme=dark" alt="TypeScript, React, Next.js, NestJS, Prisma, MUI"/></td>
+    <td align="center" width="33%"><b>Java & backend</b><br/><br/><img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,kafka,rabbitmq&perline=3&theme=light" alt="Java, Spring, Maven, Gradle, Kafka, RabbitMQ"/></td>
+    <td align="center" width="33%"><b>Veri & altyapı</b><br/><br/><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,kubernetes,aws&perline=3&theme=light" alt="PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS"/></td>
+    <td align="center" width="33%"><b>Frontend & TypeScript</b><br/><br/><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,prisma,materialui&perline=3&theme=light" alt="TypeScript, React, Next.js, NestJS, Prisma, MUI"/></td>
   </tr>
 </table>
 
@@ -79,8 +79,8 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 ## 📊 GitHub'da
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true&bg_color=070d1f&title_color=00d4ff&text_color=c8d4ee&icon_color=1f6bff&ring_color=00d4ff&border_radius=16&locale=tr" alt="GitHub istatistikleri"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true&bg_color=070d1f&title_color=00d4ff&text_color=c8d4ee&border_radius=16&locale=tr" alt="En çok kullandığım diller"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HalibrahimArslan&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f5fff&text_color=3d4b6b&icon_color=1f5fff&ring_color=0891d1&border_radius=16&locale=tr" alt="GitHub istatistikleri"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HalibrahimArslan&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f5fff&text_color=3d4b6b&border_radius=16&locale=tr" alt="En çok kullandığım diller"/>
 </p>
 
 <p align="center">
