@@ -2,7 +2,7 @@
 """Profil README'sindeki SVG görselleri üretir.
 
 Kullanım:  python3 assets/generate.py
-Renkler docs/style.css paletiyle aynıdır. Kart metnini değiştirmek için
+Renkler aşağıdaki palet sabitlerinden gelir. Kart metnini değiştirmek için
 CARDS listesini düzenleyip betiği yeniden çalıştır.
 """
 from pathlib import Path
@@ -10,11 +10,23 @@ from html import escape
 
 OUT = Path(__file__).parent
 
-INK, INK2, LINE = "#0f1530", "#172048", "#2a3670"
-TEXT, SOFT, MUTED = "#eef0fa", "#d7dbef", "#a0a8d0"
-C1, C2, C3, C4, C5 = "#ffd166", "#ff7a5c", "#f2557f", "#8a6cff", "#4f8dff"
+# Açık, kurumsal ve canlı palet
+INK, INK2, LINE = "#ffffff", "#f4f7ff", "#dfe6f5"      # kart zemini, chip zemini, kenarlık
+TEXT, SOFT, MUTED = "#0b1736", "#3d4b6b", "#5a6a8f"    # başlık, gövde, chip metni
+C1, C2, C3, C4, C5 = "#0891d1", "#1f5fff", "#5b3df5", "#9b30e8", "#059669"
+H1, H2, H3 = "#0a5cff", "#3b4dff", "#7b3df0"           # başlık gradyanı
 SANS = "'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace"
+
+
+# Senior Java ilanlarında en sık istenen teknolojiler (başlıkta gösterilir)
+TECH = [
+    "Java 21+", "Spring Boot", "Spring Cloud", "Spring Security", "Hibernate / JPA",
+    "Microservices", "REST", "gRPC", "Kafka", "RabbitMQ",
+    "PostgreSQL", "MongoDB", "Redis", "Elasticsearch",
+    "Docker", "Kubernetes", "AWS", "CI/CD",
+    "JUnit 5", "Testcontainers", "Prometheus", "Grafana", "OAuth2 / Keycloak",
+]
 
 
 def hexagon(cx, cy, r):
@@ -25,23 +37,32 @@ def hexagon(cx, cy, r):
 
 # ---------------------------------------------------------------- header
 def header():
-    W, H = 1200, 340
-    floats = [(1010, 90, 46, C4, 0), (1110, 200, 30, C5, 1.2), (930, 230, 22, C2, 2.1),
-              (1060, 300, 16, C1, .6), (860, 120, 12, C3, 1.7)]
+    W, H = 1200, 430
+    x, y, pills = 64, 252, []
+    for t in TECH:
+        w = int(len(t) * 10.2 + 28)
+        if x + w > W - 60:
+            x, y = 64, y + 46
+        pills.append(f'<rect x="{x}" y="{y}" width="{w}" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/>'
+                     f'<text x="{x + w / 2}" y="{y + 23.5}" text-anchor="middle">{escape(t)}</text>')
+        x += w + 10
+    pills = "".join(pills)
+    H = y + 36 + 40  # son satırın altına boşluk
+    floats = [(1030, 100, 50, 0, .9), (1128, 178, 26, 1.2, .55), (905, 165, 22, 2.1, .5),
+              (1125, 50, 14, .6, .45), (860, 70, 12, 1.7, .5)]
     hexes = "\n".join(
         f'<polygon class="f" style="animation-delay:-{d}s" points="{hexagon(x, y, r)}" '
-        f'fill="none" stroke="{c}" stroke-width="2" opacity=".55"/>'
-        for x, y, r, c, d in floats)
+        f'fill="none" stroke="#fff" stroke-width="2.2" opacity="{o}"/>'
+        for x, y, r, d, o in floats)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
 <defs>
-  <linearGradient id="g" x1="0" x2="1">
-    <stop offset="0" stop-color="{C1}"/><stop offset=".25" stop-color="{C2}"/>
-    <stop offset=".5" stop-color="{C3}"/><stop offset=".75" stop-color="{C4}"/>
-    <stop offset="1" stop-color="{C5}"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="{H1}"/><stop offset=".55" stop-color="{H2}"/><stop offset="1" stop-color="{H3}"/>
   </linearGradient>
-  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="{C4}" stop-opacity=".35"/><stop offset="1" stop-color="{C4}" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="{C5}" stop-opacity=".22"/><stop offset="1" stop-color="{C5}" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="{LINE}" stroke-width=".6" opacity=".45"/></pattern>
+  <radialGradient id="glow1" cx=".88" cy=".05" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#00b4ff" stop-opacity=".35"/><stop offset="1" stop-color="#00b4ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#5ef0ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-width=".6" opacity=".12"/></pattern>
   <clipPath id="clip"><rect width="{W}" height="{H}" rx="22"/></clipPath>
 </defs>
 <style>
@@ -55,28 +76,22 @@ def header():
   @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
 </style>
 <g clip-path="url(#clip)">
-  <rect width="{W}" height="{H}" fill="{INK}"/>
+  <rect width="{W}" height="{H}" fill="url(#bg)"/>
   <rect width="{W}" height="{H}" fill="url(#grid)"/>
   <rect width="{W}" height="{H}" fill="url(#glow1)"/>
   <rect width="{W}" height="{H}" fill="url(#glow2)"/>
   {hexes}
-  <g transform="translate(1010 90)">
-    <polygon points="{hexagon(0, 0, 26)}" fill="{INK2}" stroke="{C1}" stroke-width="3" stroke-linejoin="round"/>
-  </g>
-  <rect y="{H - 6}" width="{W}" height="6" fill="url(#g)"/>
+  <polygon points="{hexagon(1030, 100, 27)}" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="{hexagon(1030, 100, 15)}" fill="none" stroke="{H1}" stroke-width="3" stroke-linejoin="round"/>
 </g>
-<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="none" stroke="{LINE}"/>
 
 <g font-family="{MONO}" font-size="17" class="in">
-  <text x="64" y="84" fill="{MUTED}"><tspan fill="{C1}">~/</tspan>backend <tspan fill="{C4}">❯</tspan> whoami<tspan class="cur" fill="{C1}"> ▍</tspan></text>
+  <text x="64" y="84" fill="#dbe6ff"><tspan fill="#5ef0ff">~/</tspan>backend <tspan fill="#fff">❯</tspan> whoami<tspan class="cur" fill="#5ef0ff"> ▍</tspan></text>
 </g>
-<text x="62" y="152" font-family="{SANS}" font-size="58" font-weight="800" fill="{TEXT}" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
-<rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#g)"/>
-<text x="64" y="218" font-family="{SANS}" font-size="27" font-weight="600" fill="url(#g)" class="in d2">Senior Java Engineer</text>
-<g font-family="{SANS}" font-size="18" fill="{SOFT}" class="in d3">
-  <text x="64" y="260">Spring Boot ile backend sistemleri · DDD &amp; hexagonal mimari</text>
-  <text x="64" y="288">RabbitMQ ile olay tabanlı entegrasyon · Testcontainers ile gerçek testler</text>
-</g>
+<text x="62" y="152" font-family="{SANS}" font-size="58" font-weight="800" fill="#fff" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
+<rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#acc)"/>
+<text x="64" y="218" font-family="{SANS}" font-size="27" font-weight="700" fill="#5ef0ff" class="in d2">Senior Java Engineer</text>
+<g font-family="{MONO}" font-size="17" font-weight="600" fill="#fff" class="in d3">{pills}</g>
 </svg>'''
     (OUT / "header.svg").write_text(svg, encoding="utf-8")
 
@@ -108,7 +123,7 @@ CARDS = [
          lines=["Birleşmiş MR/PR'lardan ekran görüntülü sürüm dokümanı;",
                 "web, sunum, Markdown ve PDF çıktısı."],
          stack=["NestJS", "Prisma", "React", "Playwright"]),
-    dict(slug="prisma-audit", name="prisma-audit", tag="OPEN SOURCE · NPM", color=C3,
+    dict(slug="prisma-audit", name="prisma-audit", tag="OPEN SOURCE · NPM", color=C1,
          lines=["Hibernate Envers yaklaşımını Prisma'ya taşır:",
                 "*Aud tabloları, Revision kaydı, AuditReader."],
          stack=["TypeScript", "Prisma", "Node.js CLI"]),
@@ -122,20 +137,20 @@ def card(c):
         w = int(len(s) * 7.4 + 18)
         if x + w > W - 20:
             break
-        chips.append(f'<rect x="{x}" y="138" width="{w}" height="24" rx="12" fill="{INK}" stroke="{LINE}"/>'
+        chips.append(f'<rect x="{x}" y="138" width="{w}" height="24" rx="12" fill="{INK2}" stroke="{LINE}"/>'
                      f'<text x="{x + w / 2}" y="154.5" text-anchor="middle">{escape(s)}</text>')
         x += w + 8
     lines = "".join(f'<text x="24" y="{96 + i * 22}">{escape(l)}</text>' for i, l in enumerate(c["lines"]))
     name_size = 24 if len(c["name"]) < 18 else 21
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(c['name'])}">
 <defs>
-  <radialGradient id="r" cx="1" cy="0" r=".9"><stop offset="0" stop-color="{c['color']}" stop-opacity=".18"/><stop offset="1" stop-color="{c['color']}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="r" cx="1" cy="0" r=".9"><stop offset="0" stop-color="{c['color']}" stop-opacity=".10"/><stop offset="1" stop-color="{c['color']}" stop-opacity="0"/></radialGradient>
   <clipPath id="k"><rect width="{W}" height="{H}" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#k)">
-  <rect width="{W}" height="{H}" fill="{INK2}"/>
+  <rect width="{W}" height="{H}" fill="{INK}"/>
   <rect width="{W}" height="{H}" fill="url(#r)"/>
-  <rect width="5" height="{H}" fill="{c['color']}"/>
+  <rect width="6" height="{H}" fill="{c['color']}"/>
   <polygon points="{hexagon(W - 38, 38, 15)}" fill="none" stroke="{c['color']}" stroke-width="2.2" stroke-linejoin="round"/>
 </g>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="16" fill="none" stroke="{LINE}"/>
@@ -152,11 +167,11 @@ def divider():
     W, H = 1200, 24
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs><linearGradient id="g" x1="0" x2="1">
-<stop offset="0" stop-color="{C1}" stop-opacity="0"/><stop offset=".2" stop-color="{C2}"/>
-<stop offset=".5" stop-color="{C3}"/><stop offset=".8" stop-color="{C4}"/>
-<stop offset="1" stop-color="{C5}" stop-opacity="0"/></linearGradient></defs>
+<stop offset="0" stop-color="{C1}" stop-opacity="0"/><stop offset=".25" stop-color="{C1}"/>
+<stop offset=".5" stop-color="{C2}"/><stop offset=".75" stop-color="{C3}"/>
+<stop offset="1" stop-color="{C4}" stop-opacity="0"/></linearGradient></defs>
 <rect y="11" width="{W}" height="2" fill="url(#g)"/>
-<polygon points="{hexagon(600, 12, 9)}" fill="{INK}" stroke="{C1}" stroke-width="2"/>
+<polygon points="{hexagon(600, 12, 9)}" fill="#fff" stroke="{C2}" stroke-width="2"/>
 </svg>'''
     (OUT / "divider.svg").write_text(svg, encoding="utf-8")
 

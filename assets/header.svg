@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
 <defs>
-  <linearGradient id="g" x1="0" x2="1">
-    <stop offset="0" stop-color="#ffd166"/><stop offset=".25" stop-color="#ff7a5c"/>
-    <stop offset=".5" stop-color="#f2557f"/><stop offset=".75" stop-color="#8a6cff"/>
-    <stop offset="1" stop-color="#4f8dff"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a5cff"/><stop offset=".55" stop-color="#3b4dff"/><stop offset="1" stop-color="#7b3df0"/>
   </linearGradient>
-  <radialGradient id="glow1" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#8a6cff" stop-opacity=".35"/><stop offset="1" stop-color="#8a6cff" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glow2" cx="0" cy="1" r=".6"><stop offset="0" stop-color="#4f8dff" stop-opacity=".22"/><stop offset="1" stop-color="#4f8dff" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#2a3670" stroke-width=".6" opacity=".45"/></pattern>
-  <clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
+  <radialGradient id="glow1" cx=".88" cy=".05" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#00b4ff" stop-opacity=".35"/><stop offset="1" stop-color="#00b4ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#5ef0ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-width=".6" opacity=".12"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="420" rx="22"/></clipPath>
 </defs>
 <style>
   .f{animation:float 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
@@ -21,30 +20,24 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <g clip-path="url(#clip)">
-  <rect width="1200" height="340" fill="#0f1530"/>
-  <rect width="1200" height="340" fill="url(#grid)"/>
-  <rect width="1200" height="340" fill="url(#glow1)"/>
-  <rect width="1200" height="340" fill="url(#glow2)"/>
-  <polygon class="f" style="animation-delay:-0s" points="987.0,50.2 1033.0,50.2 1056.0,90.0 1033.0,129.8 987.0,129.8 964.0,90.0" fill="none" stroke="#8a6cff" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-1.2s" points="1095.0,174.0 1125.0,174.0 1140.0,200.0 1125.0,226.0 1095.0,226.0 1080.0,200.0" fill="none" stroke="#4f8dff" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-2.1s" points="919.0,210.9 941.0,210.9 952.0,230.0 941.0,249.1 919.0,249.1 908.0,230.0" fill="none" stroke="#ff7a5c" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-0.6s" points="1052.0,286.1 1068.0,286.1 1076.0,300.0 1068.0,313.9 1052.0,313.9 1044.0,300.0" fill="none" stroke="#ffd166" stroke-width="2" opacity=".55"/>
-<polygon class="f" style="animation-delay:-1.7s" points="854.0,109.6 866.0,109.6 872.0,120.0 866.0,130.4 854.0,130.4 848.0,120.0" fill="none" stroke="#f2557f" stroke-width="2" opacity=".55"/>
-  <g transform="translate(1010 90)">
-    <polygon points="-13.0,-22.5 13.0,-22.5 26.0,0.0 13.0,22.5 -13.0,22.5 -26.0,0.0" fill="#172048" stroke="#ffd166" stroke-width="3" stroke-linejoin="round"/>
-  </g>
-  <rect y="334" width="1200" height="6" fill="url(#g)"/>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#glow1)"/>
+  <rect width="1200" height="420" fill="url(#glow2)"/>
+  <polygon class="f" style="animation-delay:-0s" points="1005.0,56.7 1055.0,56.7 1080.0,100.0 1055.0,143.3 1005.0,143.3 980.0,100.0" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.9"/>
+<polygon class="f" style="animation-delay:-1.2s" points="1115.0,155.5 1141.0,155.5 1154.0,178.0 1141.0,200.5 1115.0,200.5 1102.0,178.0" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.55"/>
+<polygon class="f" style="animation-delay:-2.1s" points="894.0,145.9 916.0,145.9 927.0,165.0 916.0,184.1 894.0,184.1 883.0,165.0" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.5"/>
+<polygon class="f" style="animation-delay:-0.6s" points="1118.0,37.9 1132.0,37.9 1139.0,50.0 1132.0,62.1 1118.0,62.1 1111.0,50.0" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.45"/>
+<polygon class="f" style="animation-delay:-1.7s" points="854.0,59.6 866.0,59.6 872.0,70.0 866.0,80.4 854.0,80.4 848.0,70.0" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.5"/>
+  <polygon points="1016.5,76.6 1043.5,76.6 1057.0,100.0 1043.5,123.4 1016.5,123.4 1003.0,100.0" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="1022.5,87.0 1037.5,87.0 1045.0,100.0 1037.5,113.0 1022.5,113.0 1015.0,100.0" fill="none" stroke="#0a5cff" stroke-width="3" stroke-linejoin="round"/>
 </g>
-<rect x=".5" y=".5" width="1199" height="339" rx="22" fill="none" stroke="#2a3670"/>
 
 <g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace" font-size="17" class="in">
-  <text x="64" y="84" fill="#a0a8d0"><tspan fill="#ffd166">~/</tspan>backend <tspan fill="#8a6cff">❯</tspan> whoami<tspan class="cur" fill="#ffd166"> ▍</tspan></text>
+  <text x="64" y="84" fill="#dbe6ff"><tspan fill="#5ef0ff">~/</tspan>backend <tspan fill="#fff">❯</tspan> whoami<tspan class="cur" fill="#5ef0ff"> ▍</tspan></text>
 </g>
-<text x="62" y="152" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#eef0fa" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
-<rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#g)"/>
-<text x="64" y="218" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="27" font-weight="600" fill="url(#g)" class="in d2">Senior Java Engineer</text>
-<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="18" fill="#d7dbef" class="in d3">
-  <text x="64" y="260">Spring Boot ile backend sistemleri · DDD &amp; hexagonal mimari</text>
-  <text x="64" y="288">RabbitMQ ile olay tabanlı entegrasyon · Testcontainers ile gerçek testler</text>
-</g>
+<text x="62" y="152" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#fff" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
+<rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#acc)"/>
+<text x="64" y="218" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#5ef0ff" class="in d2">Senior Java Engineer</text>
+<g font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace" font-size="17" font-weight="600" fill="#fff" class="in d3"><rect x="64" y="252" width="109" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="118.5" y="275.5" text-anchor="middle">Java 21+</text><rect x="183" y="252" width="140" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="253.0" y="275.5" text-anchor="middle">Spring Boot</text><rect x="333" y="252" width="150" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="408.0" y="275.5" text-anchor="middle">Spring Cloud</text><rect x="493" y="252" width="181" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="583.5" y="275.5" text-anchor="middle">Spring Security</text><rect x="684" y="252" width="181" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="774.5" y="275.5" text-anchor="middle">Hibernate / JPA</text><rect x="875" y="252" width="160" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="955.0" y="275.5" text-anchor="middle">Microservices</text><rect x="1045" y="252" width="68" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="1079.0" y="275.5" text-anchor="middle">REST</text><rect x="64" y="298" width="68" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="98.0" y="321.5" text-anchor="middle">gRPC</text><rect x="142" y="298" width="79" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="181.5" y="321.5" text-anchor="middle">Kafka</text><rect x="231" y="298" width="109" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="285.5" y="321.5" text-anchor="middle">RabbitMQ</text><rect x="350" y="298" width="130" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="415.0" y="321.5" text-anchor="middle">PostgreSQL</text><rect x="490" y="298" width="99" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="539.5" y="321.5" text-anchor="middle">MongoDB</text><rect x="599" y="298" width="79" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="638.5" y="321.5" text-anchor="middle">Redis</text><rect x="688" y="298" width="160" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="768.0" y="321.5" text-anchor="middle">Elasticsearch</text><rect x="858" y="298" width="89" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="902.5" y="321.5" text-anchor="middle">Docker</text><rect x="957" y="298" width="130" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="1022.0" y="321.5" text-anchor="middle">Kubernetes</text><rect x="64" y="344" width="58" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="93.0" y="367.5" text-anchor="middle">AWS</text><rect x="132" y="344" width="79" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="171.5" y="367.5" text-anchor="middle">CI/CD</text><rect x="221" y="344" width="99" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="270.5" y="367.5" text-anchor="middle">JUnit 5</text><rect x="330" y="344" width="170" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="415.0" y="367.5" text-anchor="middle">Testcontainers</text><rect x="510" y="344" width="130" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="575.0" y="367.5" text-anchor="middle">Prometheus</text><rect x="650" y="344" width="99" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="699.5" y="367.5" text-anchor="middle">Grafana</text><rect x="759" y="344" width="201" height="36" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/><text x="859.5" y="367.5" text-anchor="middle">OAuth2 / Keycloak</text></g>
 </svg>
