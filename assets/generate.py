@@ -24,7 +24,7 @@ TECH = [
     "Java 21+", "Spring Boot", "Spring Cloud", "Spring Security", "Hibernate / JPA",
     "Microservices", "REST", "gRPC", "Kafka", "RabbitMQ",
     "PostgreSQL", "MongoDB", "Redis", "Elasticsearch",
-    "Docker", "Kubernetes", "AWS", "Terraform", "CI/CD",
+    "Docker", "Kubernetes", "AWS", "CI/CD",
     "JUnit 5", "Testcontainers", "Prometheus", "Grafana", "OAuth2 / Keycloak",
 ]
 
