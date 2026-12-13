@@ -1,4 +1,5 @@
 import { LayerViz } from "./layers.js";
+import { initScroll } from "./scroll.js";
 
 const dict = {
   en: {
@@ -47,6 +48,11 @@ const dict = {
     "g.desc": "A schema-first API with Spring for GraphQL; JPA entities, relations and custom scalar types.",
 
     "projects.ts": "Full-stack and TypeScript",
+    "oc.kind": "Self-hosted social media scheduler",
+    "oc.desc": "A full-stack application for managing Instagram, LinkedIn and TikTok accounts from a single panel. You write a post once, each platform's rules are checked before publishing, and the post is scheduled on a calendar. When the time comes, a separate publishing worker running on BullMQ posts it, retrying automatically on transient errors and preventing duplicate posts. Platform tokens are stored encrypted with AES-256-GCM, and workspaces, brands and roles let agencies manage several clients.",
+    "oc.l1": "Source code",
+    "oc.l2": "Live demo",
+    "oc.alt": "OneClick banner: one-click posting to Instagram, LinkedIn and TikTok",
     "rm.kind": "Web application",
     "rm.desc": "Turns merged GitLab and GitHub merge requests into a release document with screenshots that a customer can actually read. It captures the screens of the test environment with Playwright, works out with rules which change affected which screen, and opens the result in the web UI, in presentation mode, and as Markdown or PDF.",
     "rm.alt": "Release Manager release document screen, with changed areas outlined in orange",
@@ -101,6 +107,7 @@ function setLang(l) {
   btn.textContent = l === "tr" ? "EN" : "TR";
   btn.setAttribute("aria-label", l === "tr" ? "Switch to English" : "Türkçeye geç");
   try { localStorage.setItem("lang", l); } catch (e) {}
+  document.dispatchEvent(new Event("langchange"));
 }
 
 let saved = null;
@@ -110,3 +117,4 @@ if (initial !== "tr") setLang(initial);
 btn.addEventListener("click", () => setLang(lang === "tr" ? "en" : "tr"));
 
 new LayerViz(document.getElementById("hero-viz"));
+initScroll();

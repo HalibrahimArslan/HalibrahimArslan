@@ -234,3 +234,69 @@ h3 a:hover { text-decoration: underline; text-decoration-color: var(--c1); text-
 .flagship .diagram { position: sticky; top: 96px; }
 @media (max-width: 960px) { .flagship .diagram { position: static; } }
 @media (max-width: 640px) { .viz-wrap { max-width: 300px; } }
+
+/* ---------------------------------------------------------------
+   Scroll-linked motion. scroll.js sets --p (0..1) on [data-scroll]
+   elements and adds .motion to <html>; without it nothing below applies.
+   --------------------------------------------------------------- */
+
+/* hero: the heading recedes and the layer viz zooms in as you leave */
+.motion .hero { --q: var(--p, 0); }
+.motion .hero-text {
+  transform: translateY(calc(var(--q) * -70px)) scale(calc(1 - var(--q) * 0.1));
+  transform-origin: left center;
+  opacity: calc(1 - var(--q) * 1.25);
+  filter: blur(calc(var(--q) * 8px));
+  will-change: transform, opacity;
+}
+.motion .viz-wrap {
+  transform: scale(calc(1 + var(--q) * 0.45)) rotate(calc(var(--q) * -14deg));
+  opacity: calc(1 - var(--q) * 0.95);
+  will-change: transform, opacity;
+}
+
+/* projects intro: pinned while the sentence lights up word by word */
+.motion .reel { height: 240vh; margin-bottom: 24px; }
+.motion .reel-inner {
+  position: sticky; top: 64px; height: calc(100svh - 64px);
+  display: flex; flex-direction: column; justify-content: center;
+}
+.motion .reel h2 {
+  font-size: clamp(3rem, 9vw, 7.5rem); line-height: 0.95; margin-bottom: 28px;
+  transform: scale(calc(1.18 - var(--p, 1) * 0.18)); transform-origin: left bottom;
+}
+.motion .reel-text {
+  font-size: clamp(1.6rem, 3.6vw, 2.9rem); line-height: 1.22; letter-spacing: -0.02em;
+  font-weight: 700; max-width: 26ch; color: var(--text);
+}
+.motion .reel-text .w { color: var(--line); transition: color .35s ease; }
+.motion .reel-text .w.on { color: var(--text); }
+
+/* project media: tilted back like an opening lid, settling flat as it arrives */
+.motion .feature { --e: calc(1 - var(--p, 1)); }
+.motion .feature > .shot,
+.motion .feature > .code,
+.motion .feature > .diagram {
+  transform: perspective(1600px) rotateX(calc(var(--e) * 22deg)) scale(calc(1 - var(--e) * 0.16)) translateY(calc(var(--e) * 60px));
+  transform-origin: center bottom;
+  opacity: calc(1 - var(--e) * 0.75);
+  will-change: transform, opacity;
+}
+.motion .feature > .feature-text {
+  transform: translateY(calc(var(--e) * 36px));
+  opacity: calc(1 - var(--e) * 0.8);
+}
+
+/* contact: the card grows into the frame */
+.motion .contact {
+  transform: scale(calc(0.92 + var(--p, 1) * 0.08));
+  opacity: calc(0.35 + var(--p, 1) * 0.65);
+}
+
+@media (max-width: 640px) {
+  .motion .reel { height: 190vh; }
+  .motion .reel-inner { top: 56px; height: calc(100svh - 56px); }
+  .motion .feature > .shot,
+  .motion .feature > .code,
+  .motion .feature > .diagram { transform: perspective(1200px) rotateX(calc(var(--e) * 14deg)) scale(calc(1 - var(--e) * 0.1)); }
+}
