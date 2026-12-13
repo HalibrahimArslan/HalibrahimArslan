@@ -43,16 +43,19 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 
 <table>
   <tr>
+    <td colspan="2"><a href="https://github.com/HalibrahimArslan/oneclick"><img src="assets/cards/oneclick.svg" alt="OneClick" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/Release-Manager"><img src="assets/cards/release-manager.svg" alt="Release-Manager" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/HalibrahimArslan/prisma-audit"><img src="assets/cards/prisma-audit.svg" alt="prisma-audit" width="100%"/></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://github.com/HalibrahimArslan/queue-app"><img src="assets/cards/rabbit-lab.svg" alt="rabbit-lab" width="100%"/></a></td>
     <td width="50%"><a href="https://github.com/HalibrahimArslan/hexagonal-101"><img src="assets/cards/hexagonal-101.svg" alt="hexagonal-101" width="100%"/></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/HalibrahimArslan/spring-retry-recovery"><img src="assets/cards/spring-retry-recovery.svg" alt="spring-retry-recovery" width="100%"/></a></td>
     <td width="50%"><a href="https://github.com/HalibrahimArslan/graphql-spring-boot"><img src="assets/cards/graphql-spring-boot.svg" alt="graphql-spring-boot" width="100%"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/HalibrahimArslan/Release-Manager"><img src="assets/cards/release-manager.svg" alt="Release-Manager" width="100%"/></a></td>
-    <td width="50%"><a href="https://github.com/HalibrahimArslan/prisma-audit"><img src="assets/cards/prisma-audit.svg" alt="prisma-audit" width="100%"/></a></td>
   </tr>
 </table>
 
