@@ -31,7 +31,7 @@
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
+  <section class="hero" id="top" data-scroll="exit">
     <div class="hero-text">
       <h1>Halil İbrahim Arslan</h1>
       <p class="role">Senior Full Stack Developer</p>
@@ -50,12 +50,14 @@
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-h">
-    <header class="section-head">
+    <header class="section-head reel" data-scroll="pin">
+      <div class="reel-inner">
       <h2 id="projects-h" data-i18n="projects.h">Projeler</h2>
-      <p data-i18n="projects.intro">Kendi geliştirdiğim projelerden bir seçki: Java backend'lerden TypeScript ile yazılmış full-stack uygulamalara. Hepsinin kodu GitHub'da.</p>
+      <p class="reel-text" data-words data-i18n="projects.intro">Kendi geliştirdiğim projelerden bir seçki: Java backend'lerden TypeScript ile yazılmış full-stack uygulamalara. Hepsinin kodu GitHub'da.</p>
+      </div>
     </header>
 
-    <article class="feature flagship">
+    <article class="feature flagship" data-scroll="enter">
       <div class="feature-text">
         <span class="kind" data-i18n="w.kind">Java, uçtan uca depo yönetim sistemi</span>
         <h3><a href="https://github.com/HalibrahimArslan/open-wms">Open WMS</a></h3>
@@ -87,7 +89,7 @@
       </figure>
     </article>
 
-    <article class="feature">
+    <article class="feature" data-scroll="enter">
       <div class="feature-text">
         <span class="kind" data-i18n="q.kind">Java, olay tabanlı iki servis</span>
         <h3><a href="https://github.com/HalibrahimArslan/queue-app">rabbit-lab</a></h3>
@@ -123,7 +125,7 @@
 }</code></pre>
     </article>
 
-    <article class="feature">
+    <article class="feature" data-scroll="enter">
       <div class="feature-text">
         <span class="kind" data-i18n="h.kind">Java, hexagonal mimari</span>
         <h3><a href="https://github.com/HalibrahimArslan/hexagonal-101">hexagonal-101</a></h3>
@@ -165,7 +167,21 @@
     </ul>
 
     <h3 class="more-h ts-h" data-i18n="projects.ts">Full-stack ve TypeScript</h3>
-    <article class="feature compact">
+    <article class="feature compact" data-scroll="enter">
+      <div class="feature-text">
+        <span class="kind" data-i18n="oc.kind">Kendi sunucunda çalışan sosyal medya planlayıcı</span>
+        <h3><a href="https://github.com/HalibrahimArslan/oneclick">OneClick</a></h3>
+        <p data-i18n="oc.desc">Instagram, LinkedIn ve TikTok hesaplarını tek panelden yönetmek için full-stack bir uygulama. Gönderi bir kez yazılıyor, her platformun kuralları yayınlamadan önce kontrol ediliyor ve takvimde planlanıyor. Zamanı gelince BullMQ üzerinde çalışan ayrı bir yayın worker'ı paylaşıyor; geçici hatalarda otomatik tekrar deniyor, çift paylaşımı engelliyor. Platform token'ları AES-256-GCM ile şifreli saklanıyor; workspace, marka ve rol yapısı ajansların birden fazla müşteriyi yönetmesine izin veriyor.</p>
+        <ul class="tags" aria-label="Stack">
+          <li>TypeScript</li><li>NestJS 11</li><li>React 19</li><li>Vite</li><li>TanStack Query</li><li>Tailwind 4</li><li>Prisma</li><li>PostgreSQL</li><li>Redis + BullMQ</li><li>S3</li><li>pnpm monorepo</li>
+        </ul>
+        <p class="repo-links"><a href="https://github.com/HalibrahimArslan/oneclick" data-i18n="oc.l1">Kaynak kod</a><a href="https://oneclick-demo-two.vercel.app" data-i18n="oc.l2">Canlı demo</a></p>
+      </div>
+      <figure class="shot">
+        <img src="assets/oneclick.jpg" width="1200" height="420" loading="lazy" alt="OneClick tanıtım görseli: Instagram, LinkedIn ve TikTok için tek tıkla paylaşım" data-i18n-alt="oc.alt">
+      </figure>
+    </article>
+    <article class="feature compact" data-scroll="enter">
       <div class="feature-text">
         <span class="kind" data-i18n="rm.kind">Web uygulaması</span>
         <h3><a href="https://github.com/HalibrahimArslan/Release-Manager">Release Manager</a></h3>
@@ -229,7 +245,7 @@
     </dl>
   </section>
 
-  <section class="contact" id="contact" aria-labelledby="contact-h">
+  <section class="contact" id="contact" data-scroll="enter" aria-labelledby="contact-h">
     <div class="contact-inner">
       <h2 id="contact-h" data-i18n="contact.h">İletişim</h2>
       <p data-i18n="contact.p">Senior Full Stack pozisyonları için görüşmeye açığım. Ekibinizde uçtan uca sorumluluk alabilecek bir geliştiriciye ihtiyaç varsa e-postayla ulaşabilirsiniz.</p>
