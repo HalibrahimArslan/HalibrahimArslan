@@ -7,11 +7,11 @@ const dict = {
     "nav.about": "About",
     "nav.stack": "Skills",
     "nav.contact": "Contact",
-    "hero.lead": "I design and build backend systems with Java and Spring Boot: DDD and hexagonal architecture, reliable event-driven integration with RabbitMQ, and tests that run against a real database and queue. When needed, I take on the frontend with Next.js and React as well.",
+    "hero.lead": "I build web applications end to end, from the database to the interface: on the backend, Java and Spring Boot with DDD, hexagonal architecture and reliable event-driven integration over RabbitMQ; on the frontend, TypeScript, React and Next.js. My tests run against a real database, queue and browser.",
     "hero.cta1": "See my projects",
     "hero.cta2": "Get in touch",
     "projects.h": "Projects",
-    "projects.intro": "A selection of projects I've built. Java first, then the full-stack side. All of the code is on GitHub.",
+    "projects.intro": "A selection of projects I've built, from Java backends to full-stack TypeScript applications. All of the code is on GitHub.",
 
     "w.kind": "Java, end-to-end warehouse management system",
     "w.desc": "A warehouse management system that runs warehouse operations from receiving and put-away to picking, counting and shipping, independent of any ERP. Spring Boot backend and React frontend live in separate repositories; Docker Compose brings everything up with one command.",
@@ -56,8 +56,8 @@ const dict = {
     "r.desc": "Dijkstra, A*, Bellman-Ford, and 2-opt, Or-opt and Held-Karp for the travelling salesman problem, with results visualised in notebooks.",
 
     "about.h": "About me",
-    "about.p1": "I'm a software engineer building backends in the Java and Spring Boot ecosystem. I care about keeping the domain model independent of frameworks, designing communication between services with failure in mind, and documenting behaviour with tests. My most comprehensive work, Open WMS, is a warehouse management system I built end to end, from the data model to monitoring in production.",
-    "about.p2": "I also work with Next.js and React on the frontend, and NestJS and Prisma on the TypeScript side. That lets me carry a feature from the database to the interface on my own, and act as a bridge between backend and frontend in a team.",
+    "about.p1": "I'm a full stack developer working with Java and Spring Boot on the backend and TypeScript and React on the frontend. I care about keeping the domain model independent of frameworks, designing communication between services with failure in mind, and documenting behaviour with tests. My most comprehensive work, Open WMS, is a warehouse management system I built end to end, from the data model to monitoring in production.",
+    "about.p2": "On the frontend I use Next.js and React, and on the TypeScript backend side NestJS and Prisma. I can carry a feature from the database to the interface on my own, and act as a bridge between backend and frontend in a team.",
     "of.h": "What I bring to a team",
     "o1.h": "Backend architecture",
     "o1.p": "Maintainable services built with DDD, hexagonal and onion architecture, with their rules protected by tests.",
@@ -66,7 +66,7 @@ const dict = {
     "o3.h": "Testing discipline",
     "o3.p": "Unit and slice tests, integration tests with Testcontainers, acceptance tests with Cucumber, and architecture rules with ArchUnit.",
     "o4.h": "End-to-end ownership",
-    "o4.p": "Taking a feature all the way to production, including the interface, Docker, monitoring and deployment when needed.",
+    "o4.p": "Taking a feature all the way to production, from the data model and the interface to Docker, monitoring and deployment.",
 
     "stack.h": "Skills",
     "stack.java": "Java and Spring",
@@ -78,7 +78,7 @@ const dict = {
     "stack.front": "Frontend and TypeScript",
 
     "contact.h": "Contact",
-    "contact.p": "I'm open to conversations about senior Java roles. If your team needs a Java engineer, you can reach me by email."
+    "contact.p": "I'm open to conversations about senior full stack roles. If your team needs a developer who can own features end to end, you can reach me by email."
   }
 };
 

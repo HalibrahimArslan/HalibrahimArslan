@@ -19,13 +19,12 @@ SANS = "'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,Menlo,monospace"
 
 
-# Senior Java ilanlarında en sık istenen teknolojiler (başlıkta gösterilir)
+# Senior Full Stack ilanlarında en sık istenen teknolojiler (başlıkta gösterilir)
 TECH = [
-    "Java 21+", "Spring Boot", "Spring Cloud", "Spring Security", "Hibernate / JPA",
-    "Microservices", "REST", "gRPC", "Kafka", "RabbitMQ",
-    "PostgreSQL", "MongoDB", "Redis", "Elasticsearch",
-    "Docker", "Kubernetes", "AWS", "CI/CD",
-    "JUnit 5", "Testcontainers", "Prometheus", "Grafana", "OAuth2 / Keycloak",
+    "Java 21+", "Spring Boot", "Spring Security", "Hibernate / JPA", "Microservices",
+    "REST", "GraphQL", "TypeScript", "React", "Next.js", "NestJS", "Prisma",
+    "Kafka", "RabbitMQ", "PostgreSQL", "MongoDB", "Redis",
+    "Docker", "Kubernetes", "AWS", "CI/CD", "Testcontainers", "Playwright",
 ]
 
 
@@ -54,7 +53,7 @@ def header():
         f'<polygon class="f" style="animation-delay:-{d}s" points="{hexagon(x, y, r)}" '
         f'fill="none" stroke="#fff" stroke-width="2.2" opacity="{o}"/>'
         for x, y, r, d, o in floats)
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Halil İbrahim Arslan, Senior Java Engineer">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Halil İbrahim Arslan, Senior Full Stack Developer">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="{H1}"/><stop offset=".55" stop-color="{H2}"/><stop offset="1" stop-color="{H3}"/>
@@ -86,11 +85,11 @@ def header():
 </g>
 
 <g font-family="{MONO}" font-size="17" class="in">
-  <text x="64" y="84" fill="#dbe6ff"><tspan fill="#5ef0ff">~/</tspan>backend <tspan fill="#fff">❯</tspan> whoami<tspan class="cur" fill="#5ef0ff"> ▍</tspan></text>
+  <text x="64" y="84" fill="#dbe6ff"><tspan fill="#5ef0ff">~/</tspan>full-stack <tspan fill="#fff">❯</tspan> whoami<tspan class="cur" fill="#5ef0ff"> ▍</tspan></text>
 </g>
 <text x="62" y="152" font-family="{SANS}" font-size="58" font-weight="800" fill="#fff" class="in d1" letter-spacing="-1">Halil İbrahim Arslan</text>
 <rect class="bar" x="64" y="172" width="340" height="5" rx="2.5" fill="url(#acc)"/>
-<text x="64" y="218" font-family="{SANS}" font-size="27" font-weight="700" fill="#5ef0ff" class="in d2">Senior Java Engineer</text>
+<text x="64" y="218" font-family="{SANS}" font-size="27" font-weight="700" fill="#5ef0ff" class="in d2">Senior Full Stack Developer</text>
 <g font-family="{MONO}" font-size="17" font-weight="600" fill="#fff" class="in d3">{pills}</g>
 </svg>'''
     (OUT / "header.svg").write_text(svg, encoding="utf-8")

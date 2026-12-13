@@ -1,11 +1,11 @@
 <a href="https://halibrahimarslan.github.io/HalibrahimArslan/">
-  <img src="assets/header.svg" alt="Halil İbrahim Arslan · Senior Java Engineer" width="100%"/>
+  <img src="assets/header.svg" alt="Halil İbrahim Arslan · Senior Full Stack Developer" width="100%"/>
 </a>
 
 <p align="center">
   <a href="https://halibrahimarslan.github.io/HalibrahimArslan/"><img src="https://img.shields.io/badge/Portfolyo-1f5fff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolyo"/></a>
   <a href="mailto:arslan.halibrahim@gmail.com"><img src="https://img.shields.io/badge/arslan.halibrahim@gmail.com-0891d1?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"/></a>
-  <img src="https://img.shields.io/badge/Senior_Java_pozisyonlarına_açığım-059669?style=for-the-badge&logo=openjdk&logoColor=white" alt="Senior Java pozisyonlarına açığım"/>
+  <img src="https://img.shields.io/badge/Senior_Full_Stack_pozisyonlarına_açığım-059669?style=for-the-badge&logo=stackshare&logoColor=white" alt="Senior Full Stack pozisyonlarına açığım"/>
 </p>
 
 ```java
@@ -13,13 +13,13 @@ public record Engineer(String name, String role, Set<String> focus) {}
 
 var me = new Engineer(
     "Halil İbrahim Arslan",
-    "Senior Java Engineer",
-    Set.of("Spring Boot", "DDD & Hexagonal", "Event-driven / RabbitMQ",
-           "Testcontainers ile gerçek testler", "Next.js & React (gerektiğinde)")
+    "Senior Full Stack Developer",
+    Set.of("Java & Spring Boot", "TypeScript, React & Next.js", "NestJS & Prisma",
+           "DDD & Hexagonal", "Event-driven / RabbitMQ", "Testcontainers & Playwright")
 );
 ```
 
-Java ve Spring Boot ile backend sistemleri tasarlıyorum. Domain'i altyapıdan ayırmayı, entegrasyonu olaylarla güvenilir kılmayı ve testleri mock'a değil **gerçek veritabanı ve kuyruğa** karşı koşturmayı seviyorum. Gerektiğinde Next.js ve React ile ön yüzü de üstleniyorum.
+Bir özelliği **veritabanından arayüze kadar** uçtan uca geliştiriyorum. Backend'de Java ve Spring Boot ile domain'i altyapıdan ayıran, olaylarla güvenilir entegre olan servisler; ön yüzde TypeScript, React ve Next.js ile kullanışlı arayüzler kuruyorum. Testleri mock'a değil gerçek veritabanı, kuyruk ve tarayıcıya karşı koşturmayı seviyorum.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -84,5 +84,5 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 </p>
 
 <p align="center">
-  <sub>📍 Türkiye · Senior Java rolleri için konuşmaya her zaman açığım — <a href="mailto:arslan.halibrahim@gmail.com">bir e-posta at</a>.</sub>
+  <sub>📍 Türkiye · Senior Full Stack rolleri için konuşmaya her zaman açığım — <a href="mailto:arslan.halibrahim@gmail.com">bir e-posta at</a>.</sub>
 </p>
