@@ -1,4 +1,4 @@
-import { LayerViz } from "./layers.js";
+import { LayerViz, LAYERS } from "./layers.js";
 import { initScroll } from "./scroll.js";
 
 const dict = {
@@ -116,5 +116,16 @@ const initial = saved || ((navigator.language || "tr").toLowerCase().startsWith(
 if (initial !== "tr") setLang(initial);
 btn.addEventListener("click", () => setLang(lang === "tr" ? "en" : "tr"));
 
-new LayerViz(document.getElementById("hero-viz"));
+// tech tags light up, in the layer's colour, as the release wave passes through
+const chips = [...document.querySelectorAll(".hero-stack li")];
+let litChip = -2;
+new LayerViz(document.getElementById("hero-viz"), {
+  onWave(w) {
+    const i = w < 0 || w > 1.05 ? -1 : Math.min(chips.length - 1, Math.floor(w * chips.length));
+    if (i === litChip) return;
+    litChip = i;
+    chips.forEach((c, j) => c.classList.toggle("lit", j === i));
+    if (i >= 0) chips[i].style.setProperty("--glow", LAYERS[Math.round((i / (chips.length - 1)) * (LAYERS.length - 1))]);
+  },
+});
 initScroll();

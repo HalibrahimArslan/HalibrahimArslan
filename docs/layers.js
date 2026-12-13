@@ -14,6 +14,14 @@ function rgba(hex, a) {
   return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${clamp(a)})`;
 }
 
+// point at fraction u (0..1) along a hexagon's perimeter
+function hexPoint(x, y, r, u) {
+  const s = (((u % 1) + 1) % 1) * 6, k = Math.floor(s), f = s - k;
+  const a0 = (Math.PI / 3) * k, a1 = (Math.PI / 3) * (k + 1);
+  return [x + (Math.cos(a0) * (1 - f) + Math.cos(a1) * f) * r,
+          y + (Math.sin(a0) * (1 - f) + Math.sin(a1) * f) * r];
+}
+
 function hexPath(ctx, x, y, r) {
   ctx.beginPath();
   for (let k = 0; k < 6; k++) {
@@ -25,12 +33,13 @@ function hexPath(ctx, x, y, r) {
 }
 
 export class LayerViz {
-  constructor(canvas, { labels = null, scale = 0.44, story = false } = {}) {
+  constructor(canvas, { labels = null, scale = 0.44, story = false, onWave = null } = {}) {
     this.c = canvas;
     this.ctx = canvas.getContext("2d");
     this.labels = labels;          // () => [centre label, edge label], or null for none
     this.scale = scale;
     this.story = story;
+    this.onWave = onWave;          // called every frame with the wave position (-1 when idle)
     this.n = LAYERS.length;
     this.active = null;
     this.lit = LAYERS.map(() => (story ? 0 : 1));
@@ -97,6 +106,8 @@ export class LayerViz {
       ship = (local - TRAVEL * 0.85) / 1400;
     }
 
+    if (this.onWave) this.onWave(wave);
+
     // soft light behind the idea
     const coreGlow = wave >= 0 ? Math.max(0, 1 - wave * 2.5) : 0;
     const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 0.7);
@@ -141,6 +152,30 @@ export class LayerViz {
       if (k > 0.3) { ctx.shadowColor = col; ctx.shadowBlur = 16 * k; }
       ctx.stroke();
       ctx.shadowBlur = 0;
+    }
+
+    // requests travelling around the layers, a few rings, alternating direction
+    if (!reduce && !this.story && t > 1200) {
+      const fade = clamp((t - 1200) / 800);
+      for (const [i, dir, period, count] of [[2, 1, 7000, 1], [4, -1, 9500, 2], [6, 1, 12000, 3]]) {
+        const col = LAYERS[i];
+        const r = R * (0.16 + 0.84 * (i / (n - 1)));
+        const depth = (n - i) * 2.2;
+        const x = cx + m.x * depth, y = cy + m.y * depth;
+        for (let c = 0; c < count; c++) {
+          const u = dir * (t / period) + c / count + i * 0.13;
+          for (let tail = 5; tail >= 0; tail--) {
+            const [px, py] = hexPoint(x, y, r, u - dir * tail * 0.008);
+            const a = (tail === 0 ? 1 : (1 - tail / 6) * 0.45) * fade;
+            ctx.beginPath();
+            ctx.arc(px, py, tail === 0 ? 3.4 : 2.6 - tail * 0.32, 0, Math.PI * 2);
+            ctx.fillStyle = rgba(col, a);
+            if (tail === 0) { ctx.shadowColor = col; ctx.shadowBlur = 18; }
+            ctx.fill();
+            ctx.shadowBlur = 0;
+          }
+        }
+      }
     }
 
     // the release leaves the outer edge
