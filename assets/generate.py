@@ -97,12 +97,12 @@ def header():
 
 # ---------------------------------------------------------------- cards
 CARDS = [
-    dict(slug="open-wms", name="Open WMS", tag="★ AMİRAL GEMİSİ", color=C1, width=880,
+    dict(slug="open-wms", name="Open WMS", tag="JAVA · FULL-STACK", color=C1, width=880,
          lines=["ERP'den bağımsız, uçtan uca depo yönetim sistemi.",
                 "Mal kabul → adresleme → toplama → sayım → sevkiyat."],
          stack=["Java 25", "Spring Boot 4", "Spring Security", "Statemachine", "Hibernate Envers",
                 "Liquibase", "PostgreSQL", "Testcontainers", "React"]),
-    dict(slug="oneclick", name="OneClick", tag="FULL-STACK · SELF-HOSTED", color=C4, width=880,
+    dict(slug="oneclick", name="OneClick", tag="★ AMİRAL GEMİSİ", color=C4, width=880,
          lines=["Instagram, LinkedIn ve TikTok hesaplarını tek panelden yönet: bir kez yaz,",
                 "takvimde planla; BullMQ worker'ı zamanı gelince yeniden denemeyle paylaşır."],
          stack=["TypeScript", "NestJS 11", "React 19", "Vite", "TanStack Query", "Prisma",
