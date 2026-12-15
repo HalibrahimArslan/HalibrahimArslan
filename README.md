@@ -25,17 +25,21 @@ Bir özelliği **veritabanından arayüze kadar** uçtan uca geliştiriyorum. Ba
 
 ## ⭐ Amiral gemisi
 
-<a href="https://github.com/HalibrahimArslan/open-wms"><img src="assets/cards/open-wms.svg" alt="Open WMS" width="100%"/></a>
+<a href="https://github.com/HalibrahimArslan/oneclick"><img src="assets/cards/oneclick.svg" alt="OneClick" width="100%"/></a>
 
-Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlarını yöneten, ERP'den bağımsız bir depo yönetim sistemi. Spring Boot [backend](https://github.com/HalibrahimArslan/open-wms) ve React [arayüz](https://github.com/HalibrahimArslan/open-wms-app) ayrı depolarda; Docker Compose ile tek komutta ayağa kalkıyor.
+**Bir kez yaz, üç platformda yayınla.** OneClick, Instagram, LinkedIn ve TikTok hesaplarını tek panelden yöneten, kendi sunucunda çalışan bir sosyal medya planlayıcı. Ekip her platform için ayrı sekme açmıyor, gönderiyi üç kez yeniden yazmıyor; içerik bir kez hazırlanıyor, takvimde planlanıyor ve zamanı gelince kendiliğinden yayınlanıyor.
+
+**Muadillerinden farkı ne?** Buffer, Hootsuite, Later ve Sprout Social gibi hazır araçlar iyi iş çıkarıyor; ama hepsi aylık abonelikle, genellikle hesap ve kullanıcı sayısına göre fiyatlanıyor ve müşterilerinin token'larını, içeriklerini kendi bulutunda tutuyor. Ajans büyüdükçe fatura da büyüyor. OneClick'te lisans bedeli yok: kendi sunucunda koşuyor, hesap ve kullanıcı sayısında yapay bir sınır yok, veri ve token'lar senin altyapında kalıyor. Kaynak kodu açık olduğu için eksik bir özelliği bekleyip durmak yerine ekleyebiliyorsun.
+
+[Kaynak kod](https://github.com/HalibrahimArslan/oneclick) · [Canlı demo](https://oneclick-demo-two.vercel.app)
 
 | | |
 | :-- | :-- |
-| 🔌 **ERP'den bağımsız çekirdek** | Mikro ve Uyumsoft entegrasyonları tek bir `ErpOrderGateway` sözleşmesinin adaptörleri. Yeni ERP = bu arayüzü uygulayan bir servis; ERP yoksa sistem yerel veriyle çalışır. |
-| 🔁 **İş akışları** | Benzersiz barkodun yaşam döngüsü Spring Statemachine ile, toplama adresi seçimi Strategy deseniyle yönetilir. |
-| 🧱 **Altyapı** | Hibernate Envers ile denetim kaydı, Spring Security + JWT, JCache önbellek, Liquibase şema yönetimi. |
-| 🧪 **Test** | Testcontainers üzerinde PostgreSQL 18 ile entegrasyon testleri; API sözleşme testleri yanıtları kayıtlı snapshot'larla karşılaştırır. |
-| 📈 **Canlı ortam** | Actuator + Prometheus, Sentry, yapılandırılmış loglar, MinIO, WebSocket bildirimleri, gömülü Metabase raporları. |
+| ⏱️ **Zamanında, tek seferde** | Ayrı bir BullMQ yayın worker'ı zamanı gelince paylaşıyor; geçici hatalarda kendiliğinden yeniden deniyor, çift paylaşımı engelliyor. |
+| ✅ **Reddedilmeden önce yakala** | Her platformun medya ve metin kuralları yayından önce denetleniyor; hata, paylaşım anında değil taslakta çıkıyor. |
+| 🔐 **Müşteri token'ları güvende** | Platform token'ları AES-256-GCM ile şifreli saklanıyor ve kendi veritabanında duruyor. |
+| 🏢 **Ajanslar için tasarlandı** | Workspace, marka ve rol yapısıyla birden fazla müşteri tek kurulumdan yönetiliyor. |
+| 🧱 **Modern altyapı** | NestJS 11, React 19, Vite, TanStack Query, Prisma, PostgreSQL, Redis + BullMQ, S3; pnpm monorepo. |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -43,7 +47,7 @@ Mal kabulden adreslemeye, toplamadan sayım ve sevkiyata kadar depo operasyonlar
 
 <table>
   <tr>
-    <td colspan="2"><a href="https://github.com/HalibrahimArslan/oneclick"><img src="assets/cards/oneclick.svg" alt="OneClick" width="100%"/></a></td>
+    <td colspan="2"><a href="https://github.com/HalibrahimArslan/open-wms"><img src="assets/cards/open-wms.svg" alt="Open WMS" width="100%"/></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/HalibrahimArslan/Release-Manager"><img src="assets/cards/release-manager.svg" alt="Release-Manager" width="100%"/></a></td>

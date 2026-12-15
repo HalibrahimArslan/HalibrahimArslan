@@ -49,7 +49,7 @@ const dict = {
 
     "projects.ts": "Full-stack and TypeScript",
     "oc.kind": "Self-hosted social media scheduler",
-    "oc.desc": "A full-stack application for managing Instagram, LinkedIn and TikTok accounts from a single panel. You write a post once, each platform's rules are checked before publishing, and the post is scheduled on a calendar. When the time comes, a separate publishing worker running on BullMQ posts it, retrying automatically on transient errors and preventing duplicate posts. Platform tokens are stored encrypted with AES-256-GCM, and workspaces, brands and roles let agencies manage several clients.",
+    "oc.desc": "Write once, publish on three platforms. OneClick is a self-hosted social media scheduler that runs Instagram, LinkedIn and TikTok accounts from a single panel: a post is prepared once, each platform's rules are checked before publishing, it is scheduled on a calendar and, when the time comes, shared by a separate BullMQ worker that retries transient failures and prevents double posts. Ready-made tools such as Buffer, Hootsuite, Later or Sprout Social charge a monthly subscription that scales with accounts and users, and keep your clients' tokens in their cloud. OneClick has no licence fee and no account or user cap; data and tokens (encrypted with AES-256-GCM) stay on your infrastructure. Workspaces, brands and roles let an agency manage many clients from one installation.",
     "oc.l1": "Source code",
     "oc.l2": "Live demo",
     "oc.alt": "OneClick banner: one-click posting to Instagram, LinkedIn and TikTok",
